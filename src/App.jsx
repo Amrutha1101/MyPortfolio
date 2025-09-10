@@ -1,9 +1,13 @@
-import Navbar from "./sections/Navbar"
+import Hero from "./sections/Hero";
+import Navbar from "./sections/Navbar";
 
 const App = () => {
   return (
-    <Navbar />
-  )
-}
+    <div>
+      <Navbar />,
+      <Hero />
+    </div>
+  );
+};
 
-export default App
+export default App;

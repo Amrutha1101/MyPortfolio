@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import { navLinks } from "../constants";
-import { div } from "three/tsl";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
