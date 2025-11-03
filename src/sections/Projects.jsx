@@ -64,7 +64,7 @@ const Projects = () => {
 
              <a
               className="flex items-center gap-2 cursor-pointer text-white-600 relative z-50"
-              href={currentProject.href}
+              href={currentProject.href} 
               target="_blank"
               rel="noreferrer">
               <p>Check Live Site</p>
