@@ -21,48 +21,14 @@ export const navLinks = [
   },
 ];
 
-export const clientReviews = [
-  {
-    id: 1,
-    name: 'Emily Johnson',
-    position: 'Marketing Director at GreenLeaf',
-    img: 'assets/review1.png',
-    review:
-      'Working with Adrian was a fantastic experience. He transformed our outdated website into a modern, user-friendly platform. His attention to detail and commitment to quality are unmatched. Highly recommend him for any web dev projects.',
-  },
-  {
-    id: 2,
-    name: 'Mark Rogers',
-    position: 'Founder of TechGear Shop',
-    img: 'assets/review2.png',
-    review:
-      'Adrian’s expertise in web development is truly impressive. He delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. He’s a true professional! Fantastic work.',
-  },
-  {
-    id: 3,
-    name: 'John Dohsas',
-    position: 'Project Manager at UrbanTech ',
-    img: 'assets/review3.png',
-    review:
-      'I can’t say enough good things about Adrian. He was able to take our complex project requirements and turn them into a seamless, functional website. His problem-solving abilities are outstanding.',
-  },
-  {
-    id: 4,
-    name: 'Ether Smith',
-    position: 'CEO of BrightStar Enterprises',
-    img: 'assets/review4.png',
-    review:
-      'Adrian was a pleasure to work with. He understood our requirements perfectly and delivered a website that exceeded our expectations. His skills in both frontend backend dev are top-notch.',
-  },
-];
 
 export const myProjects = [
   {
-    title: 'Blog website',
+    title: 'bloGlob',
     desc: 'A place where tech enthusiasts share articles, tutorials, and insights on the latest trends in web development, programming languages, and software engineering.',
     subdesc:
       '',
-    href: '',
+    href: 'https://bloglob.onrender.com',
     texture: '/textures/project/p1.mp4',
     logo: '/assets/p1-logo1.png',
     logoStyle: {
@@ -89,7 +55,7 @@ export const myProjects = [
     desc: 'Game platform that contains a variety of games built using React.js, providing users with an immersive gaming experience directly in their web browsers.',
     subdesc:
       '',
-    href: '',
+    href: 'https://fun-filled.onrender.com',
     texture: '/textures/project/p2.mp4',
     logo: '/assets/p2-logo2.jpg',
     logoStyle: {
@@ -135,20 +101,11 @@ export const workExperiences = [
     icon: '/assets/qsc.png',
     animation: 'victory',
   },
-  // {
-  //   id: 2,
-  //   name: 'Figma',
-  //   pos: 'Web Developer',
-  //   duration: '2020 - 2022',
-  //   title: "Figma is my collaborative design platform of choice. I utilize it to work seamlessly with team members and clients, facilitating real-time feedback and design iterations. Its cloud-based.",
-  //   icon: '/assets/figma.svg',
-  //   animation: 'clapping',
-  // },
   {
     id: 3,
     name: 'iBuild Building Solutions',
     pos: 'Junior Web Developer - Intern',
-    duration: '2022 - 2022',
+    duration: '2022 - 2023',
     title: "At iBuild Building Solutions, I contributed to the development and maintenance of the company's website. I worked on implementing new features, optimizing performance, and ensuring a seamless user experience.",
     icon: '/assets/iBuild.PNG',
     animation: 'salute',
