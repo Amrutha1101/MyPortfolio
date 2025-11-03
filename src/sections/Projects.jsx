@@ -9,13 +9,13 @@ import CanvasLoader from '../components/Loading.jsx';
 import DemoComputer from '../components/DemoComputer.jsx';
 
 const projectCount = myProjects.length;
-console.log("myProjects: ", myProjects);
-console.log("projectCount: ", projectCount);
+("myProjects: ", myProjects);
+("projectCount: ", projectCount);
 const Projects = () => {
   const [selectedProjectIndex, setSelectedProjectIndex] = useState(0);
 
   const handleNavigation = (direction) => {
-    console.log("Navigating: ", direction);
+    ("Navigating: ", direction);
     setSelectedProjectIndex((prevIndex) => {
       if (direction === 'previous') {
         return prevIndex === 0 ? projectCount - 1 : prevIndex - 1;
@@ -30,7 +30,7 @@ const Projects = () => {
   }, [selectedProjectIndex]);
 
   const currentProject = myProjects[selectedProjectIndex];
-console.log("Rendering project:", currentProject.title);
+("Rendering project:", currentProject.title);
 
   return (
     <section className="c-space my-20" id="projects">
